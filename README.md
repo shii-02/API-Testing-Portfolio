@@ -1,2 +1,53 @@
-# API-Testing-Portfolio
-Manual API Testing Practice using Postman
+# API Testing Portfolio
+
+## Project Overview
+This project demonstrates my practical knowledge of Manual API Testing using Postman. It focuses on testing API requests, validating response data, and documenting test results.
+
+## Project Objectives
+- Understand and practise API testing.
+- Test different HTTP methods.
+- Validate API response status codes and JSON data.
+- Design and execute API Test Cases.
+- Record test results and document defects.
+
+## Tools and Technologies
+- **Postman** – Sending API requests and validating responses.
+- **JSONPlaceholder** – Practice REST API.
+- **Microsoft Excel** – Preparing Test Cases and Test Execution Reports.
+- **GitHub** – Storing and managing portfolio files.
+
+## Testing Scope
+
+| HTTP Method | Purpose |
+|---|---|
+| GET | Retrieve data |
+| POST | Create data |
+| PUT | Update data |
+| DELETE | Delete data |
+
+## Testing Activities
+- API Status Code Validation
+- JSON Response Validation
+- Required Field Validation
+- Data Type Validation
+- Response Value Validation
+- Positive Testing
+- Negative Testing
+- Test Execution and Bug Reporting
+
+## Project Structure
+- `01_Test_Cases/` – API Test Cases
+- `02_Postman_Collection/` – Exported Postman Collection
+- `03_Test_Execution_Report/` – Test Execution Results
+- `04_Bug_Reports/` – Bug Reports
+- `05_Screenshots/` – Testing Evidence
+
+## API Used
+JSONPlaceholder: https://jsonplaceholder.typicode.com/
+
+**Note:** JSONPlaceholder is a free practice API. Some write operations, such as POST, PUT and DELETE, simulate changes and do not permanently save data.
+
+## Project Status
+In Progress
+
+More test cases, execution results, and testing documentation will be added as the project develops.
