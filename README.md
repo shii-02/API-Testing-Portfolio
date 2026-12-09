@@ -51,3 +51,22 @@ JSONPlaceholder: https://jsonplaceholder.typicode.com/
 In Progress
 
 More test cases, execution results, and testing documentation will be added as the project develops.
+
+## Project Files
+
+This project includes the following testing documents:
+
+### 1. Test Cases
+- [API Test Cases](01_Test_Cases/API_Test_Cases.xlsx)
+
+Contains test scenarios, test steps, expected results, actual results, and execution status.
+
+### 2. Test Execution
+- [Test Execution Summary](03_Test_Execution/Test_Execution_Summary.md)
+
+Provides the test execution results, pass rate, failure rate, and testing findings.
+
+### 3. Bug Reports
+- [Bug Reports](04_Bug_Reports/Bug_Reports.md)
+
+Documents identified issues, including bug descriptions, steps to reproduce, expected results, and actual results.
