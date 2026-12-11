@@ -54,7 +54,7 @@ More test cases, execution results, and testing documentation will be added as t
 
 ## Project Files
 
-This project includes the following testing documents:
+This project includes the following testing documents and resources:
 
 ### 1. Test Cases
 - [API Test Cases](01_Test_Cases/API_Test_Cases.xlsx)
@@ -64,9 +64,22 @@ Contains test scenarios, test steps, expected results, actual results, and execu
 ### 2. Test Execution
 - [Test Execution Summary](03_Test_Execution/Test_Execution_Summary.md)
 
-Provides the test execution results, pass rate, failure rate, and testing findings.
+Contains test execution statistics, pass rate, failure rate, and testing observations.
 
-### 3. Bug Reports
+### 3. Postman Collection
+- [User API Testing Collection](02_Postman_Collection/User%20API%20Testing.postman_collection.json)
+
+Contains API requests for GET, POST, PUT, and DELETE operations, including Postman test scripts.
+
+### 4. Bug Reports
+- [Bug Reports](04_Bug_Reports/Bug_Reports.md)
+
+Documents identified issues, including bug descriptions, steps to reproduce, expected results, actual results, severity, and priority.
+
+### 5. Test Evidence
+- [Test Evidence](05_Test_Evidence/)
+
+Contains Postman screenshots showing API responses, HTTP status codes, and test results.
 - [Bug Reports](04_Bug_Reports/Bug_Reports.md)
 
 Documents identified issues, including bug descriptions, steps to reproduce, expected results, and actual results.
