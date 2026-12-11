@@ -80,6 +80,3 @@ Documents identified issues, including bug descriptions, steps to reproduce, exp
 - [Test Evidence](05_Test_Evidence/)
 
 Contains Postman screenshots showing API responses, HTTP status codes, and test results.
-- [Bug Reports](04_Bug_Reports/Bug_Reports.md)
-
-Documents identified issues, including bug descriptions, steps to reproduce, expected results, and actual results.
