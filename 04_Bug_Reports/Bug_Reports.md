@@ -91,4 +91,32 @@ The API returned a 201 Created status code and accepted the string value "abc" a
 
 ---
 
-**Note:** These findings are based on assumed validation requirements for practice purposes. JSONPlaceholder is a simulated API and does not provide a production validation contract. The findings should not be interpreted as confirmed production defects.
+## Testing Observation 1: API_TC015 – Post Still Accessible After DELETE
+
+**Test Case ID:** API_TC015
+
+**Endpoint:** GET /posts/1
+
+**Related Operation:** DELETE /posts/1
+
+**Observation:**
+
+After sending a DELETE request to /posts/1, a subsequent GET request to the same endpoint still returns the original post with status code 200 OK.
+
+**Expected Result:**
+
+The post should no longer be accessible after a successful DELETE operation.
+
+**Actual Result:**
+
+The API returns the original post with status code 200 OK.
+
+**Status:** Observed – Not a confirmed defect.
+
+---
+
+## Testing Notes
+
+- BUG-001 and BUG-002 are findings based on assumed validation requirements for practice purposes. They are not confirmed defects against an official API specification.
+- API_TC015 demonstrates a limitation of JSONPlaceholder. Its POST, PUT, and DELETE operations simulate changes and do not permanently modify stored resources.
+- These findings should not be interpreted as confirmed production defects.
