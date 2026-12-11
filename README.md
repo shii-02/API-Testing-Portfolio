@@ -61,15 +61,15 @@ This project includes the following testing documents and resources:
 
 Contains test scenarios, test steps, expected results, actual results, and execution status.
 
-### 2. Test Execution
-- [Test Execution Summary](03_Test_Execution/Test_Execution_Summary.md)
-
-Contains test execution statistics, pass rate, failure rate, and testing observations.
-
-### 3. Postman Collection
+### 2. Postman Collection
 - [User API Testing Collection](02_Postman_Collection/User%20API%20Testing.postman_collection.json)
 
 Contains API requests for GET, POST, PUT, and DELETE operations, including Postman test scripts.
+
+### 3. Test Execution
+- [Test Execution Summary](03_Test_Execution/Test_Execution_Summary.md)
+
+Contains test execution statistics, pass rate, failure rate, and testing observations.
 
 ### 4. Bug Reports
 - [Bug Reports](04_Bug_Reports/Bug_Reports.md)
