@@ -45,6 +45,9 @@ The API returned a 201 Created status code, and the response body contained the 
 
 **Status:** Open
 
+**Note:** This finding is based on an assumed validation requirement
+for practice purposes. JSONPlaceholder does not provide an official
+validation specification confirming this expected behaviour.
 ---
 
 ## BUG-002: API allows creating a post with an invalid userId data type
@@ -89,6 +92,9 @@ The API returned a 201 Created status code and accepted the string value "abc" a
 
 **Status:** Open
 
+**Note:** This finding is based on an assumed validation requirement
+for practice purposes. JSONPlaceholder does not provide an official
+validation specification confirming this expected behaviour.
 ---
 
 ## Testing Observation 1: API_TC015 – Post Still Accessible After DELETE
