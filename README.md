@@ -43,11 +43,11 @@ This project demonstrates my practical knowledge of Manual API Testing using Pos
 
 ## Project Structure
 
-- `01_Test_Cases/` – API test cases
-- `02_Postman_Collection/` – Exported Postman collection
-- `03_Test_Execution/` – Test execution summary
-- `04_Bug_Reports/` – Bug reports and testing observations
-- `05_Test_Evidence/` – Postman screenshots and testing evidence
+- [01_Test_Cases/](01_Test_Cases/) – API test cases
+- [02_Postman_Collection/](02_Postman_Collection/) – Exported Postman collection
+- [03_Test_Execution/](03_Test_Execution/) – Test execution summary
+- [04_Bug_Reports/](04_Bug_Reports/) – Bug reports and testing observations
+- [05_Test_Evidence/](05_Test_Evidence/) – Postman screenshots and testing evidence
 
 ## API Used
 
@@ -62,14 +62,53 @@ This project demonstrates my practical knowledge of Manual API Testing using Pos
 | Pass | 20 |
 | Fail | 3 |
 | Blocked | 0 |
+| Not Run | 0 |
 | **Total** | **23** |
 
-**Pass Rate:** 86.96%
+| Metric | Result |
+|---|---:|
+| Execution Progress | 100% |
+| Pass Rate | 86.96% |
+| Failure Rate | 13.04% |
 
-**Note:** Some failed test cases are based on assumed validation requirements for practice purposes. They are not confirmed defects against an official API specification.
+**Note:** Some failed test cases are based on assumed validation requirements for practice purposes rather than an official API specification. They should not be interpreted as confirmed defects in a production API.
 
 ## Project Status
 
-Completed – Initial Version
+**Completed – Initial Version**
 
-This portfolio demonstrates practical experience in manual API testing, including test case design, Postman request execution, response validation, and testing documentation.
+This portfolio demonstrates practical knowledge of manual API testing, including test case design, Postman request execution, response validation, test execution, result analysis, and testing documentation.
+
+## Project Files
+
+This project includes the following testing documents and resources:
+
+### 1. Test Cases
+
+- [API Test Cases](01_Test_Cases/API_Test_Cases.xlsx)
+
+Contains test scenarios, test steps, expected results, actual results, and execution status.
+
+### 2. Postman Collection
+
+- [User API Testing Collection](02_Postman_Collection/User%20API%20Testing.postman_collection.json)
+
+Contains API requests for GET, POST, PUT, and DELETE operations, including Postman test scripts.
+
+### 3. Test Execution
+
+- [Test Execution Summary](03_Test_Execution/Test_Execution_Summary.md)
+
+Contains test execution statistics, pass rate, failure rate, and testing observations.
+
+### 4. Bug Reports
+
+- [Bug Reports](04_Bug_Reports/Bug_Reports.md)
+
+Documents testing findings, including bug descriptions, steps to reproduce, expected results, actual results, severity, and priority.
+
+### 5. Test Evidence
+
+- [Test Evidence](05_Test_Evidence/)
+
+Contains Postman screenshots showing API responses, HTTP status codes, and test results.
